@@ -3,9 +3,6 @@ Welcome to the NoxesiumUtils wiki!
 > ⚠️ **The Wiki is under development and may have missing information!**
 ## Table of contents
 - [[Home]]
-	- [[#What is the purpose of this?]]
-	- [[#Prerequisites]]
-	- [[#Implementing Noxesium into your server]]
 - [[Commands]]
 - [[Server rules]]
 - [[Entity rules]]
